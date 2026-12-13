@@ -339,9 +339,9 @@ Deployment Study of SparseTSF," *IEEE Access*, 2026, doi: [10.1109/ACCESS.2026.3
   journal={IEEE Access}, 
   title={One Model for Long-Term Forecast Horizons: A Multi-Horizon Training and Deployment Study of SparseTSF}, 
   year={2026},
-  volume={},
+  volume={14},
   number={},
-  pages={1-1},
+  pages={188405-188429},
   keywords={Modeling;Training;Forecasting;Cells (biology);Seeds (agriculture);Timing;Head;Windows;Radio access networks;Regional area networks;Dynamic layers;lightweight models;multi-horizon forecasting;parameter sharing;time series forecasting},
   doi={10.1109/ACCESS.2026.3757380}}
 ```
