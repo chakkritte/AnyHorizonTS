@@ -335,9 +335,9 @@ Deployment Study of SparseTSF," *IEEE Access*, 2026, doi: [10.1109/ACCESS.2026.3
 
 ```bibtex
 @ARTICLE{11815865,
-  author="{Termritthikun, Chakkrit and Dorji, Karma and Umer, Ayaz and Lee, Ivan}",
+  author={Termritthikun, Chakkrit and Dorji, Karma and Umer, Ayaz and Lee, Ivan},
   journal={IEEE Access}, 
-  title="{One Model for Long-Term Forecast Horizons: A Multi-Horizon Training and Deployment Study of SparseTSF}", 
+  title={One Model for Long-Term Forecast Horizons: A Multi-Horizon Training and Deployment Study of SparseTSF}, 
   year={2026},
   volume={14},
   pages={188405-188429},
